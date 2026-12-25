@@ -1,5 +1,7 @@
 # Arun Labs
 
+Developed by [Venkata Arun kumar Telidevulapalli](https://github.com/arunspeaks) · Arun Labs
+
 Edit docs/index.html for the homepage and docs/privacy.html for the PaisaPlan policy.
 All assets use relative URLs. Preview with `python3 -m http.server 8080 -d docs`.
 
